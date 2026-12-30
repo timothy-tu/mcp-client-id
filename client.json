@@ -1,0 +1,10 @@
+{
+  "client_id": "https://timothy-tu.github.io/mcp-client-id/client.json",
+  "client_name": "Test data reader",
+  "client_uri": "https://timothy-tu.github.io/mcp-client-id/",
+  "redirect_uris": ["http://127.0.0.1:8917/callback", "http://localhost:8917/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "app:test:db:read"
+}
